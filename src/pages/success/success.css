@@ -1,0 +1,20 @@
+.success-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f0fff4;
+  text-align: center;
+}
+
+.success-container h1 {
+  color: #27ae60;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.success-container p {
+  font-size: 18px;
+  color: #555;
+}
