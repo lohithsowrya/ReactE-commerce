@@ -19,23 +19,23 @@ function Carousel() {
     <div className="slider-container">
       <Slider {...settings}>
         <div>
-          <img src="public/fashionStyle.webp" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/>   
+          <img src="/fashionStyle.webp" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/>   
         </div>
         <div>
-          <img src="public/modernSale.avif" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/> 
+          <img src="/modernSale.avif" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/> 
           
         </div>
         <div>
-            <img src="public/Onlinesale.jpg" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/> 
+            <img src="/Onlinesale.jpg" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/> 
         </div>
         <div>
-          <img src="public/OnlineShop.jpg" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/> 
+          <img src="/OnlineShop.jpg" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/> 
         </div>
         <div>
-           <img src="public/Sixtyoff.avif" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/> 
+           <img src="/Sixtyoff.avif" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/> 
         </div>
         <div>
-          <img src="public/summersale.webp" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/> 
+          <img src="/summersale.webp" alt="" height={'500px'} width={'100%'} style={{objectFit:'cover',objectPosition:"center"}}/> 
         </div>
       </Slider>
     </div>
